@@ -3,7 +3,7 @@ I like to spend my time in design and testing of Machines and Robots.<br/>
 <br/>
 I have degrees in mechanical engineering from IIT Kanpur [India] and IOE Thapathali Campus [Nepal]. <br/>
 Please Click 
-[My CV & Portfolio](https://sites.google.com/view/aryalrupendra-portfolio/home)
+[My CV & Portfolio](https://docs.google.com/presentation/d/176djONueKhfb6X_Pt4rNpzIp04zkODB_1lyFf_WvMIo/edit?usp=sharing)
 and [Research](https://www.researchgate.net/profile/Rupendra_Aryal/research) 
 to view my past works. <br/>
 <br/>
